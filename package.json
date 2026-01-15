@@ -1,6 +1,6 @@
 {
   "name": "add-convex-best-practices-skills",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Install Convex best practices as AI coding assistant skills",
   "bin": {
     "add-convex-best-practices-skills": "./bin/cli.js"

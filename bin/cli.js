@@ -13,7 +13,7 @@ const SKILL_DIRS = [
   ".claude/skills",
   ".codex/skills",
   ".github/skills",
-  ".droid/skills",
+  ".factory/skills",
 ].map((dir) => path.join(os.homedir(), dir, SKILL_NAME));
 
 const FILES_TO_COPY = ["AGENTS.md", "SKILL.md", "README.md"];
