@@ -2,6 +2,20 @@
 
 Comprehensive best practices guide for building scalable Convex applications, optimized for AI agents and LLMs.
 
+## Installation
+
+```bash
+npx add-convex-best-practices-skills
+```
+
+To uninstall:
+
+```bash
+npx add-convex-best-practices-skills --uninstall
+```
+
+This installs the skill to: `~/.cursor/skills`, `~/.opencode/skills`, `~/.claude/skills`, `~/.codex/skills`, `~/.github/skills`, `~/.droid/skills`
+
 ## Overview
 
 This skill provides 20+ rules across 6 categories:
@@ -51,6 +65,11 @@ To add a new rule:
 3. Fill in the template with the rule details
 4. Update `SKILL.md` quick reference
 5. Regenerate `AGENTS.md`
+
+## Credits
+
+- **Skill structure** based on [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills/tree/react-best-practices)
+- **Best practices** adapted from [Convex Best Practices](https://docs.convex.dev/understanding/best-practices/)
 
 ## References
 

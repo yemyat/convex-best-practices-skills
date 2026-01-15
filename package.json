@@ -1,0 +1,28 @@
+{
+  "name": "add-convex-best-practices-skills",
+  "version": "1.0.0",
+  "description": "Install Convex best practices as AI coding assistant skills",
+  "bin": {
+    "add-convex-best-practices-skills": "./bin/cli.js"
+  },
+  "files": [
+    "bin",
+    "AGENTS.md",
+    "SKILL.md",
+    "README.md",
+    "rules"
+  ],
+  "keywords": [
+    "convex",
+    "ai",
+    "skills",
+    "cursor",
+    "claude",
+    "codex"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yemyat/convex-best-practices-skills.git"
+  }
+}
