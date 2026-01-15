@@ -47,15 +47,6 @@ Each rule file contains:
 - **Correct example** - Recommended approach
 - **Reference** - Link to official documentation
 
-## Files
-
-- `SKILL.md` - Skill description and quick reference
-- `AGENTS.md` - Compiled document with all rules
-- `metadata.json` - Version and reference metadata
-- `rules/_sections.md` - Section definitions
-- `rules/_template.md` - Template for new rules
-- `rules/*.md` - Individual rule files
-
 ## Contributing
 
 To add a new rule:
